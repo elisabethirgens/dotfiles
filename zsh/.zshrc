@@ -16,11 +16,11 @@ plugins=(git)
 
 source $ZSH/oh-my-zsh.sh
 
-# Activate mise
-eval "$(~/.local/bin/mise activate zsh)"
-
 # Tell mise to find config directory in my dotfiles repo (instead of ~/.config/mise)
 export MISE_CONFIG_DIR="$HOME/proj/dotfiles/mise"
+
+# Activate mise
+eval "$(~/.local/bin/mise activate zsh)"
 
 # Set PATH for Google Cloud SDK and enable command completion for gcloud
 if [ -e ~/google-cloud-sdk/ ]; then
